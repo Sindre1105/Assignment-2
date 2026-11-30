@@ -8,8 +8,8 @@ A responsive webpage that displays the Bodø/Glimt squad as cards. Each card sho
 - Image + 3 pieces of information per player
 
 ## Links
-- GitHub Repository: []
-- Live Deployment: []
+- GitHub Repository: [https://github.com/Sindre1105/Assignment-2]
+- Live Deployment: [https://sindre1105.github.io/Assignment-2/]
 
 ## Disclaimer
 This is a student project created for educational purposes and is not an official or affiliated website.
